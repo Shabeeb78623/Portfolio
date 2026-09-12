@@ -1,0 +1,1 @@
+.avatar{background:url('/profile.png') center/cover;font-size:0}.brand .mark{display:none}main{display:flex;flex-direction:column}main>.hero{order:1}main>.experience{order:2}main>.about-grid{order:3}main>.featured{order:4}main>.projects{order:5}main>.contact{order:6}
