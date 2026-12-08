@@ -5,7 +5,8 @@ import './legal.css';
 const apps = {
   miju: { name: 'Miju', purpose: 'community and personal information management' },
   ente: { name: 'Ente Vadakara', purpose: 'local community information, services, events, and initiatives' },
-  uni: { name: 'UniCompass', purpose: 'student guidance, education planning, and academic opportunities' }
+  uni: { name: 'UniCompass', purpose: 'student guidance, education planning, and academic opportunities' },
+  thayyil: { name: 'Thayyil Family Directory', purpose: 'private family profiles, relationships, contact information, and family records' }
 };
 
 export default function Legal({ page = 'privacy' }) {
